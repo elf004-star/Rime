@@ -1,0 +1,7 @@
+# ibus-rime 用户配置
+config_version: "1.0"
+style:
+  horizontal: true
+  inline_preedit: true
+  preedit_style: composition
+  cursor_type: insert
